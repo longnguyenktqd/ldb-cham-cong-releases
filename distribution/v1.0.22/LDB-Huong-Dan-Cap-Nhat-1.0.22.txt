@@ -1,0 +1,12 @@
+﻿LDB 1.0.22 - BÁO CÁO CÔNG VÀ LƯƠNG
+
+MỞ: Quản lý > Lương > Báo cáo công & lương. Chọn tháng / nhân viên.
+MỚI: Tổng quan công/lương; bảng công ngày 1-31; các mục cần đối chiếu; file Excel 6 trang kèm ba trang chi tiết cũ.
+GMAIL: Trong Cài đặt, tự chọn mẫu Tổng quan + Công 31 ngày nếu muốn dùng cho lịch gửi ngày 1. Khách cũ giữ mẫu đang dùng; thư đã chờ giữ nguyên tệp đã tạo.
+Số ngày có công là ngày có giờ hoàn chỉnh, không tự quy đổi công chuẩn hoặc trừ lương tháng. Thực nhận đã trừ tạm ứng; Đã trả thêm không cộng lại tạm ứng. Ngày trống không coi là nghỉ không phép.
+
+CẬP NHẬT: Tạo thêm bản sao lưu. Chạy LDB-Cai-Dat-Cham-Cong-1.0.22.exe trên cùng máy/Windows, xác nhận quản trị và chờ hoàn tất. Không gỡ hoặc tự xóa dữ liệu cũ. Kiểm tra lại nhân viên, công, ảnh, lương đã chốt và bản quyền sau cài. Giữ nguyên mã máy, mã kích hoạt và cách tính lương cũ.
+
+Kênh tải chính thức: https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest
+File LDB-Bao-Cao-Mau.xlsx chỉ chứa dữ liệu nhân viên giả để xem mẫu.
+Hotline / Zalo 0355636456.
