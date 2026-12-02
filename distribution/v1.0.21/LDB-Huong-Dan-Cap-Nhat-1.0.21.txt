@@ -1,0 +1,19 @@
+LDB 1.0.21 — CẬP NHẬT GIỮ DỮ LIỆU VÀ MÃ KÍCH HOẠT
+
+1. Trong LDB, tải thêm một bản sao lưu trước khi cập nhật.
+2. Chạy LDB-Cai-Dat-Cham-Cong-1.0.21.exe trên cùng máy/Windows đang dùng. Không gỡ hoặc tự xóa dữ liệu cũ.
+3. Xác nhận quyền quản trị Windows, chờ Cài đặt / Cập nhật hoàn tất.
+4. Mở biểu tượng Chấm công cửa hàng LDB trên Desktop. Kiểm tra nhân viên, công, ảnh, lương và bản quyền.
+
+Giữ nguyên dữ liệu, mã máy, mã kích hoạt, thời hạn gói, nơi lưu dữ liệu và cách tính lương cũ. Không cần cấp lại mã hoặc mua lại gói chỉ vì cập nhật. Bộ cài tiếp tục giữ một biểu tượng Desktop, không xóa file dữ liệu hoặc bộ cài cũ.
+
+Mới: Quản lý → Cài đặt → Kết nối hỗ trợ LDB. Mặc định tắt; chủ cửa hàng chủ động bật sau khi đọc thông báo. Khi bật, máy gửi mã máy, phiên bản, hạn gói và lần mở/tương tác gần nhất để LDB hỗ trợ cập nhật và kiểm tra thời hạn. Không gửi mã kích hoạt, khóa cấp mã, nhân viên, PIN, ảnh, công chi tiết hoặc lương. Không tự cấp quyền tiếp thị. Tắt kết nối không ảnh hưởng chấm công/bản quyền.
+
+Mất mạng gửi bù khi LDB chạy lại và có mạng. Lần dùng gần nhất không phải trạng thái đang online. Cài lại cùng mã máy không cộng thêm lượt cài xác nhận. Máy chưa bật kết nối không gửi dữ liệu này.
+
+PDF đầy đủ 26 trang: trang 26 hướng dẫn kết nối hỗ trợ; trang 24-25 hướng dẫn gửi Excel cho kế toán theo tháng/khoảng ngày qua Gmail LDB. Các báo cáo và cách tính lương cũ giữ nguyên trong 1.0.21.
+
+Giữ các chức năng chọn ổ lưu dữ liệu, tự gửi báo cáo ngày 1, gửi bù, gửi ngay, lương tháng/lương giờ, hoa hồng, phụ cấp và phiếu lương. Đã kiểm tra nâng cấp 1.0.20 → 1.0.21 và 124 kiểm tra hồi quy phần mềm trong vùng thử riêng.
+
+Tải chính thức: https://pmchamcong.pages.dev
+Hotline / Zalo: 0355636456
