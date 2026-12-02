@@ -1,0 +1,17 @@
+LDB 1.0.20 — SỬA TRÙNG BIỂU TƯỢNG DESKTOP
+
+1. Tạo thêm bản sao lưu trong LDB trước khi cập nhật.
+2. Chạy LDB-Cai-Dat-Cham-Cong-1.0.20.exe trên cùng máy và Windows đã dùng chấm công.
+3. Bấm Cài đặt / Cập nhật, xác nhận quyền quản trị Windows và chờ hoàn tất.
+4. Mở biểu tượng Chấm công cửa hàng LDB trên Desktop; kiểm tra bảng công, lương, ảnh và bản quyền.
+
+Bản sửa giữ một biểu tượng dùng chung mở chương trình mới nhất. Không tạo thêm biểu tượng cá nhân khi biểu tượng dùng chung đã có. Bộ cài tự dọn các shortcut LDB cũ đã xác minh; tài khoản Windows khác sẽ được dọn shortcut cũ khi mở LDB sau cập nhật.
+
+Chỉ dọn shortcut .lnk. Không xóa thư mục chương trình cũ, bộ cài đã tải, dữ liệu công/lương, ảnh hoặc mã kích hoạt. Không gỡ phần mềm hoặc tự xóa thư mục dữ liệu trước khi cài.
+
+Nếu có biểu tượng bị Windows khóa hoặc không đủ quyền xóa, LDB sẽ thông báo để kiểm tra; không xóa nhầm shortcut khác hoặc làm hỏng dữ liệu.
+
+Bộ cài này đã được kiểm tra nâng cấp từ 1.0.19, kiểm tra dữ liệu và bản quyền cũ, 123 kiểm tra hồi quy và các tình huống Desktop dùng chung/cá nhân.
+Kênh tải chính thức: https://pmchamcong.pages.dev và GitHub longnguyenktqd/ldb-cham-cong-releases. Chỉ tải bộ cài từ kênh chính thức.
+
+Hotline / Zalo: 0355636456

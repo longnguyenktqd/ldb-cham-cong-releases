@@ -4,7 +4,16 @@ Phần mềm chấm công tại máy cửa hàng, có ảnh đối chiếu, bả
 
 **Hotline / Zalo hỗ trợ: [0355636456](https://zalo.me/0355636456)**
 
-## Mới trong bản 1.0.19: gửi báo cáo chỉ cần email nhận
+## Mới trong bản 1.0.20: chỉ giữ một biểu tượng Desktop
+
+- Sửa việc Desktop dùng chung và Desktop cá nhân cùng có biểu tượng LDB sau cập nhật.
+- Bộ cài giữ một biểu tượng dùng chung mở bản mới nhất, tự dọn **shortcut LDB cũ đã xác minh**. Tài khoản Windows khác được dọn shortcut trùng khi mở LDB sau cập nhật.
+- Chỉ dọn tệp `.lnk`; **không xóa chương trình cũ, bộ cài đã tải, dữ liệu công/lương, ảnh hoặc mã kích hoạt**. Giữ nguyên shortcut không thuộc LDB.
+- Đã kiểm tra nâng cấp 1.0.19 → 1.0.20, dữ liệu và bản quyền cũ, 123 kiểm tra hồi quy cùng các tình huống trùng biểu tượng/đổi tài khoản Windows/biểu tượng bị khóa.
+- Khách cũ sao lưu rồi chạy bộ cài trên cùng máy/Windows, không gỡ hoặc xóa dữ liệu cũ. Đây là cập nhật miễn phí, không cần cấp lại mã.
+- Giữ các chức năng gửi Excel qua Gmail LDB và chọn ổ lưu dữ liệu của 1.0.19. PDF vẫn 25 trang; hướng dẫn riêng của bản sửa nằm trong `LDB-Huong-Dan-Cap-Nhat-1.0.20.txt`.
+
+## Các cải tiến từ bản 1.0.19: gửi báo cáo chỉ cần email nhận
 
 - Quản lý nhập tối đa 10 email nhận; LDB gửi từ **longnguyen.ktqd@gmail.com**, khách không cần mật khẩu ứng dụng Gmail.
 - Tự gửi Excel tháng trước vào 08:00 ngày 1, giờ Việt Nam. Máy tắt/mất mạng hoặc dịch vụ hết lượt: lưu hàng đợi tại máy, gửi bù khi có thể. Không tự gửi các tháng trước khi bật.
@@ -53,11 +62,11 @@ Lương tháng cố định hoặc theo giờ, hoa hồng theo doanh số nhập
 
 Khách chỉ cần bộ cài `.exe`. Tài liệu PDF có thể mở trên máy tính hoặc điện thoại để xem từng bước.
 
-## Cập nhật từ bản cũ lên 1.0.19
+## Cập nhật từ bản cũ lên 1.0.20
 
-**[Xem hướng dẫn cập nhật giữ dữ liệu và mã kích hoạt](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest/download/LDB-Huong-Dan-Cap-Nhat-1.0.19.txt).**
+**[Xem hướng dẫn cập nhật giữ dữ liệu và mã kích hoạt](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest/download/LDB-Huong-Dan-Cap-Nhat-1.0.20.txt).**
 
-Tạo và tải thêm bản sao lưu, dùng đúng tài khoản Windows cũ, thoát LDB ở khay hệ thống rồi chạy bộ cài 1.0.19 bằng quyền quản trị Windows. Bộ cài chuyển dữ liệu sang dịch vụ bảo vệ riêng và giữ mã kích hoạt cùng thời hạn gói cũ. Mở biểu tượng Desktop để kiểm tra lại nhân viên, công và lương.
+Tạo và tải thêm bản sao lưu, dùng đúng tài khoản Windows cũ, thoát LDB ở khay hệ thống rồi chạy bộ cài 1.0.20 bằng quyền quản trị Windows. Bộ cài chuyển dữ liệu sang dịch vụ bảo vệ riêng và giữ mã kích hoạt cùng thời hạn gói cũ. Mở biểu tượng Desktop để kiểm tra lại nhân viên, công và lương.
 
 Khách dùng bản có kiểm tra cập nhật có thể bấm **Kiểm tra bản mới** trong phần mềm. Khi bật kiểm tra tự động, thông báo xuất hiện ở lần kiểm tra tiếp theo; quản lý vẫn cần tải và chạy bộ cài. Máy đã dùng 1.0.8 trở lên sẽ tự tạm dừng dịch vụ khi cài cập nhật sau này.
 
@@ -177,4 +186,4 @@ Tài liệu cập nhật ngày **02/12/2026**. Kho này cung cấp bộ cài, th
 
 Bản 1.0.15 tăng bảo vệ mã chương trình và kiểm tra bản quyền; giữ dữ liệu, mã kích hoạt, thời hạn và cách tính lương cũ. Khách cập nhật trên cùng máy/Windows, tải sao lưu trước khi cài. Nếu phát hiện thành phần chương trình bị thay đổi, cài lại bộ chính thức; không xóa dữ liệu hoặc mã kích hoạt. Không cam kết chống phân tích hoặc bẻ khóa tuyệt đối.
 
-Kho này chỉ phân phối bộ cài và tài liệu công khai, không chứa dự án mã nguồn riêng hoặc khóa cấp mã. Hai mục Source code do GitHub tự tạo; từ v1.0.15 bản nén này chỉ giữ hướng dẫn kho. Khách cài bằng tệp LDB-Cai-Dat-Cham-Cong-1.0.19.exe trong Assets.
+Kho này chỉ phân phối bộ cài và tài liệu công khai, không chứa dự án mã nguồn riêng hoặc khóa cấp mã. Hai mục Source code do GitHub tự tạo; từ v1.0.15 bản nén này chỉ giữ hướng dẫn kho. Khách cài bằng tệp LDB-Cai-Dat-Cham-Cong-1.0.20.exe trong Assets.
