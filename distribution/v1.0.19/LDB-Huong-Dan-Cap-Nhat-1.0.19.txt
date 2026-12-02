@@ -1,0 +1,28 @@
+LDB 1.0.19 — GỬI BÁO CÁO CHO KẾ TOÁN
+
+Khách chỉ nhập email nhận. Gmail gửi chung: longnguyen.ktqd@gmail.com.
+Không cần mật khẩu ứng dụng Gmail, không nhập mật khẩu Gmail vào LDB.
+
+1. Đăng nhập quản lý → Cài đặt → Gửi báo cáo Excel cho kế toán.
+2. Nhập tối đa 10 email nhận, cách nhau bằng dấu phẩy hoặc xuống dòng.
+3. Bật Tự gửi vào ngày 1 mỗi tháng → Lưu email nhận và lịch gửi.
+4. Báo cáo tháng hiện tại bắt đầu gửi lúc 08:00 ngày 1 tháng sau, giờ Việt Nam.
+5. Muốn gửi ngay: chọn tháng hoặc khoảng ngày, nhân viên → Tải Excel để kiểm tra → Xem và gửi ngay → xác nhận đúng người nhận.
+
+Lưu ý sử dụng:
+- Máy cần có điện và dịch vụ LDB đang chạy. Máy tắt hoặc mất mạng: hàng đợi giữ tại máy và gửi bù khi chạy/kết nối lại.
+- Dịch vụ Google có hạn mức chung theo ngày; khi hết lượt sẽ chờ gửi bù, không bảo đảm mọi cửa hàng đều gửi đồng thời đúng 08:00.
+- Tối đa 3 MB mỗi file. Lọc ít ngày hoặc từng nhân viên nếu file lớn.
+- Báo cáo khoảng ngày chỉ tổng hợp công, không tự chia lương tháng cố định. Tháng đã chốt và cách tính lương cũ được giữ nguyên.
+- Theo dõi từng người nhận trong Lịch sử và thư đang chờ. Gmail đã nhận thư không có nghĩa người nhận đã đọc; kiểm tra thêm Spam.
+- Nếu trạng thái chưa rõ, liên hệ LDB kiểm tra mã thư trước khi tạo yêu cầu mới để tránh gửi trùng.
+- Khi lưu/gửi, quản lý cho phép chuyển báo cáo công/lương qua Gmail LDB đến email đã nhập. Gmail có thể lưu bản thư và tệp đính kèm. Không lưu báo cáo vào bảng nhật ký dịch vụ. Không gửi ảnh, PIN hoặc toàn bộ cơ sở dữ liệu.
+- Gửi email là tính năng trả phí; hết hạn vẫn xem/tải dữ liệu cơ bản theo chính sách cũ.
+
+Cập nhật cho khách cũ:
+Tạo thêm bản sao lưu. Chạy bộ cài 1.0.19 trên cùng máy và Windows đã dùng LDB. Không gỡ phần mềm/xóa thư mục dữ liệu cũ. Mở biểu tượng LDB và kiểm tra công, lương, ảnh và bản quyền. Không cần cấp lại mã chỉ vì cập nhật.
+
+Chọn ổ lưu dữ liệu/ảnh:
+Cài đặt → Nơi lưu dữ liệu và ảnh → Đổi nơi lưu. Chọn thư mục cha trên ổ cục bộ NTFS/ReFS. LDB tạo thư mục LDB-DuLieu và đối chiếu trước khi sử dụng. Không tự kéo thả thư mục dữ liệu bằng File Explorer. Mã kích hoạt được giữ riêng ở ổ hệ thống. Chi tiết xem PDF mới.
+
+Hỗ trợ LDB / Zalo: 0355636456

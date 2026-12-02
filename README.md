@@ -4,13 +4,16 @@ Phần mềm chấm công tại máy cửa hàng, có ảnh đối chiếu, bả
 
 **Hotline / Zalo hỗ trợ: [0355636456](https://zalo.me/0355636456)**
 
-## Mới trong bản 1.0.17: sửa lỗi camera
+## Mới trong bản 1.0.19: gửi báo cáo chỉ cần email nhận
 
-- Sửa thông báo **“Dữ liệu quá lớn”** khi webcam đã có hình nhưng chấm công thất bại.
-- Kiểm tra mã/PIN trước; ảnh chỉ gửi một lần ở bước ghi công. Camera lỗi vẫn ghi công và ghi chú không có ảnh.
-- Giữ nguyên dữ liệu, mã máy/mã kích hoạt, thời hạn gói, cách tính lương và tháng đã chốt trên cùng máy/Windows.
-- Đã qua 105 kiểm tra tự động, kiểm tra bộ cài và nâng cấp từ 1.0.16 trong vùng thử riêng. Thử lại với webcam thật ở cửa hàng sau cập nhật.
-- Khách cũ bấm **Kiểm tra bản mới** trong LDB, tải và chạy bộ cài; bản này là cập nhật miễn phí, không cần cấp lại mã.
+- Quản lý nhập tối đa 10 email nhận; LDB gửi từ **longnguyen.ktqd@gmail.com**, khách không cần mật khẩu ứng dụng Gmail.
+- Tự gửi Excel tháng trước vào 08:00 ngày 1, giờ Việt Nam. Máy tắt/mất mạng hoặc dịch vụ hết lượt: lưu hàng đợi tại máy, gửi bù khi có thể. Không tự gửi các tháng trước khi bật.
+- **Gửi ngay / Tải Excel** theo tháng, khoảng ngày và nhân viên; không tự chia lại lương cố định. Có lịch sử riêng từng email và đối chiếu mã thư để tránh gửi trùng.
+- Báo cáo công/lương chuyển qua Gmail LDB đến người nhận đã nhập; Gmail có thể lưu thư và tệp đính kèm. Không gửi ảnh, PIN hoặc toàn bộ cơ sở dữ liệu. Dịch vụ có hạn mức chung theo ngày, tối đa 3 MB/file.
+- **Chọn nơi lưu dữ liệu và ảnh** trên ổ cục bộ phù hợp (ví dụ D:) trong Cài đặt. Dữ liệu được sao chép và đối chiếu trước khi chuyển; không tự kéo thả thư mục bằng File Explorer.
+- Giữ nguyên dữ liệu, mã máy/mã kích hoạt, thời hạn gói, cách tính lương và tháng đã chốt trên cùng máy/Windows. Đã kiểm tra nâng cấp trong vùng riêng; khách vẫn nên tải thêm bản sao lưu trước cập nhật.
+- PDF **25 trang**, phần gửi báo cáo mới ở trang **24-25**. Gửi email là tính năng trả phí; xem/tải dữ liệu cơ bản giữ chính sách cũ.
+- Các sửa lỗi webcam ở 1.0.17 được giữ nguyên; camera lỗi vẫn ghi công có ghi chú thiếu ảnh.
 
 ## Giao diện đơn giản hơn
 
@@ -45,16 +48,16 @@ Lương tháng cố định hoặc theo giờ, hoa hồng theo doanh số nhập
 ## Tải bộ cài và hướng dẫn
 
 - **[TẢI BỘ CÀI WINDOWS MỚI NHẤT](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest)**
-- **[XEM HƯỚNG DẪN SỬ DỤNG PDF - 23 TRANG](docs/LDB-Huong-Dan-Su-Dung.pdf)**
+- **[XEM HƯỚNG DẪN SỬ DỤNG PDF - 25 TRANG](docs/LDB-Huong-Dan-Su-Dung.pdf)**
 - **[TẢI FILE PDF VỀ MÁY](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest/download/LDB-Huong-Dan-Su-Dung.pdf)**
 
 Khách chỉ cần bộ cài `.exe`. Tài liệu PDF có thể mở trên máy tính hoặc điện thoại để xem từng bước.
 
-## Cập nhật từ bản cũ lên 1.0.17
+## Cập nhật từ bản cũ lên 1.0.19
 
-**[Xem hướng dẫn cập nhật giữ dữ liệu và mã kích hoạt](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest/download/LDB-Huong-Dan-Cap-Nhat-1.0.17.txt).**
+**[Xem hướng dẫn cập nhật giữ dữ liệu và mã kích hoạt](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest/download/LDB-Huong-Dan-Cap-Nhat-1.0.19.txt).**
 
-Tạo và tải thêm bản sao lưu, dùng đúng tài khoản Windows cũ, thoát LDB ở khay hệ thống rồi chạy bộ cài 1.0.17 bằng quyền quản trị Windows. Bộ cài chuyển dữ liệu sang dịch vụ bảo vệ riêng và giữ mã kích hoạt cùng thời hạn gói cũ. Mở biểu tượng Desktop để kiểm tra lại nhân viên, công và lương.
+Tạo và tải thêm bản sao lưu, dùng đúng tài khoản Windows cũ, thoát LDB ở khay hệ thống rồi chạy bộ cài 1.0.19 bằng quyền quản trị Windows. Bộ cài chuyển dữ liệu sang dịch vụ bảo vệ riêng và giữ mã kích hoạt cùng thời hạn gói cũ. Mở biểu tượng Desktop để kiểm tra lại nhân viên, công và lương.
 
 Khách dùng bản có kiểm tra cập nhật có thể bấm **Kiểm tra bản mới** trong phần mềm. Khi bật kiểm tra tự động, thông báo xuất hiện ở lần kiểm tra tiếp theo; quản lý vẫn cần tải và chạy bộ cài. Máy đã dùng 1.0.8 trở lên sẽ tự tạm dừng dịch vụ khi cài cập nhật sau này.
 
@@ -153,6 +156,7 @@ Tài liệu có hình minh họa và hướng dẫn:
 | 12 | Google Drive: xử lý lỗi, hết dung lượng, file bị khóa và sai tài khoản |
 | 13 | Cập nhật an toàn và xử lý sự cố thường gặp |
 | 14 | Tự đăng ký dùng thử 7 ngày, hết hạn và mua gói |
+| 24-25 | Gửi Excel cho kế toán qua Gmail LDB, lịch ngày 1, gửi ngay và lọc ngày |
 
 ## Lưu ý khi vận hành
 
@@ -166,11 +170,11 @@ Tài liệu có hình minh họa và hướng dẫn:
 
 ---
 
-Tài liệu cập nhật ngày **28/11/2026**. Kho này cung cấp bộ cài, thông báo cập nhật và hướng dẫn công khai của LDB.
+Tài liệu cập nhật ngày **02/12/2026**. Kho này cung cấp bộ cài, thông báo cập nhật và hướng dẫn công khai của LDB.
 
 
 ### Bảo vệ chương trình trong 1.0.15
 
 Bản 1.0.15 tăng bảo vệ mã chương trình và kiểm tra bản quyền; giữ dữ liệu, mã kích hoạt, thời hạn và cách tính lương cũ. Khách cập nhật trên cùng máy/Windows, tải sao lưu trước khi cài. Nếu phát hiện thành phần chương trình bị thay đổi, cài lại bộ chính thức; không xóa dữ liệu hoặc mã kích hoạt. Không cam kết chống phân tích hoặc bẻ khóa tuyệt đối.
 
-Kho này chỉ phân phối bộ cài và tài liệu công khai, không chứa dự án mã nguồn riêng hoặc khóa cấp mã. Hai mục Source code do GitHub tự tạo; từ v1.0.15 bản nén này chỉ giữ hướng dẫn kho. Khách cài bằng tệp LDB-Cai-Dat-Cham-Cong-1.0.17.exe trong Assets.
+Kho này chỉ phân phối bộ cài và tài liệu công khai, không chứa dự án mã nguồn riêng hoặc khóa cấp mã. Hai mục Source code do GitHub tự tạo; từ v1.0.15 bản nén này chỉ giữ hướng dẫn kho. Khách cài bằng tệp LDB-Cai-Dat-Cham-Cong-1.0.19.exe trong Assets.
