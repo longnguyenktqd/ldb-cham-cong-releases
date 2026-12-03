@@ -1,0 +1,49 @@
+name: Publish LDB Android 0.3.1
+on:
+  push:
+    branches: [main]
+    paths: ['distribution/android-v0.3.1/READY.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ldb-android-v0.3.1
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Fetch only reviewed public Android assets
+        run: |
+          python3 - <<'PY'
+          import urllib.request, pathlib, hashlib, os
+          repo=os.environ['GITHUB_REPOSITORY']
+          assert repo=='longnguyenktqd/ldb-cham-cong-releases'
+          base='https://raw.githubusercontent.com/'+repo+'/'+os.environ['GITHUB_SHA']+'/distribution/android-v0.3.1/'
+          expected={'HUONG-DAN-ANDROID.txt': 'c893830f3475c1e450ae1319993db6dcbfeba9fb3fdb4d1981a3cc4de7bc480d', 'LDB-Cham-Cong-Android-0.3.1.apk': '88b9adca152c4a6676066c0ab347638614bdf9f24b466407717ea8059750b17a', 'RELEASE-NOTES.md': '045e362aaf6ed3d3064b0dd25af86a3f916bbebdcddb7443b50de34a0acf3ce9', 'SHA256SUMS.txt': '98681c58a00e97d40e5f60bb4d1601fe3e2551906bf546fcb1b637f5ccf3b7ae'}
+          pathlib.Path('release-files').mkdir()
+          for name,digest in expected.items():
+              data=urllib.request.urlopen(base+name,timeout=60).read()
+              assert hashlib.sha256(data).hexdigest()==digest, name
+              pathlib.Path('release-files',name).write_bytes(data)
+          PY
+      - name: Record Windows release and publish Android separately
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.id' > windows-before.txt
+          if gh release view android-v0.3.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Android release already exists; refusing to overwrite assets'
+            exit 1
+          fi
+          gh release create android-v0.3.1 release-files/LDB-Cham-Cong-Android-0.3.1.apk release-files/HUONG-DAN-ANDROID.txt release-files/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'LDB Android 0.3.1 — Bản thử đặt tại quầy' --notes-file release-files/RELEASE-NOTES.md --draft --prerelease --latest=false
+          mkdir verified
+          gh release download android-v0.3.1 --repo "$GITHUB_REPOSITORY" --dir verified --pattern '*.apk' --pattern 'HUONG-DAN-ANDROID.txt' --pattern 'SHA256SUMS.txt'
+          cmp release-files/LDB-Cham-Cong-Android-0.3.1.apk verified/LDB-Cham-Cong-Android-0.3.1.apk
+          cmp release-files/HUONG-DAN-ANDROID.txt verified/HUONG-DAN-ANDROID.txt
+          cmp release-files/SHA256SUMS.txt verified/SHA256SUMS.txt
+          gh release edit android-v0.3.1 --repo "$GITHUB_REPOSITORY" --draft=false --prerelease --latest=false
+          gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.id' > windows-after.txt
+          cmp windows-before.txt windows-after.txt

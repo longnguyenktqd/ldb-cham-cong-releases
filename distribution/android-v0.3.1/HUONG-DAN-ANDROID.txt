@@ -1,0 +1,112 @@
+LDB ANDROID 0.3.1 — CHỌN FILE KHÔI PHỤC TRỰC TIẾP
+
+Cài đè APK cùng chữ ký lên bản Android hiện có. Không gỡ LDB hoặc xóa bộ nhớ ứng dụng.
+Giữ nguyên công, ảnh, PIN và mật khẩu quản lý. Không đổi dữ liệu/mã kích hoạt Windows.
+
+Trên thiết bị mới hoặc ứng dụng trống:
+1. Bấm Khôi phục từ bản sao trong LDB.
+2. Trình Mở tài liệu của Android mở thư mục Download. Chạm file .ldbbackup hoặc JSON bản Android cũ; chọn thư mục khác từ menu bên trái nếu cần.
+3. Nhập mật khẩu bản sao → Kiểm tra file.
+4. Đối chiếu cửa hàng, số nhân viên, lượt công và ảnh trong màn hình xem trước.
+5. Bấm Khôi phục vào máy trống. Dùng PIN và mật khẩu quản lý như trên máy cũ.
+
+Có thể bấm Quay lại để hủy, rồi mở Khôi phục để chọn file khác. Chọn file chưa ghi dữ liệu vào ứng dụng.
+Nếu trình tệp có biểu tượng xem trước, chạm vào dòng/thẻ tên file thay vì biểu tượng xem trước.
+Bản sửa dùng quyền đọc đúng file được chọn; không yêu cầu quyền truy cập toàn bộ bộ nhớ.
+Giữ phiên chọn file khi Android tạo lại màn hình LDB; phiên thao tác có thời hạn 10 phút.
+Máy có nhân viên/công/lương vẫn chặn nhập đè. Không dùng điện thoại đang chấm công để thử khôi phục.
+Chưa ghép công giữa hai máy. Hướng dẫn tính năng khác xem HUONG-DAN-ANDROID-0.3.txt đi kèm.
+
+
+LDB ANDROID 0.3.0 — SAO LƯU, KHÔI PHỤC, BỔ SUNG CÔNG VÀ GIAO DIỆN MỚI
+
+CẬP NHẬT GIỮ DỮ LIỆU
+Cài đè LDB-Cham-Cong-Android-0.3.0.apk lên bản Android cũ bằng cùng chữ ký.
+Không gỡ LDB, không xóa bộ nhớ ứng dụng để cập nhật.
+Giữ nguyên nhân viên, mã/PIN, mật khẩu quản lý, lượt chấm và ảnh gốc trên điện thoại.
+Nâng cấp chỉ thêm bảng lưu công bổ sung/điều chỉnh. Không chuyển dữ liệu hoặc mã kích hoạt Windows vào Android.
+Phần mềm, dữ liệu và khóa cấp mã Windows không thuộc đợt nâng cấp này.
+
+1. GIAO DIỆN QUẦY VÀ QUẢN TRỊ
+Màn hình quầy: camera, mã nhân viên/PIN, hai nút VÀO CA và TAN CA đặt cạnh nhau.
+Nhân viên dùng chung thiết bị đặt tại quầy, không cần Internet hoặc cài app trên máy cá nhân.
+Quản trị có bốn mục ở thanh điều hướng: Nhân viên, Bảng công, Lương, Cài đặt.
+Tổng quan hiển thị số người chưa tan ca, lượt chấm trong ngày và tình trạng sao lưu.
+Thông tin đăng nhập quản trị vẫn là mật khẩu cũ. Quản trị tự khóa khi ra nền hoặc hết thời gian không thao tác.
+Ảnh chỉ dùng đối chiếu; chưa có nhận diện khuôn mặt tự động.
+
+2. SAO LƯU CÓ MẬT KHẨU
+Quản trị → Cài đặt → Sao lưu có mật khẩu.
+Tự đặt mật khẩu bản sao 10–128 ký tự và nhập lại. Mật khẩu này có thể khác mật khẩu quản lý.
+Chọn nơi lưu. File có tên LDB-ANDROID-SAO-LUU-[thời điểm].ldbbackup.
+Nội dung gồm cửa hàng, nhân viên, mã băm PIN/mật khẩu, công, ảnh, lương, các lần chốt/mở lại, công bổ sung và lịch sử điều chỉnh.
+Bản sao được nén và mã hóa; từng khối dữ liệu được kiểm tra khi đọc để hạn chế bộ nhớ cần dùng khi có nhiều ảnh.
+Chỉ ghi nhận sao lưu thành công sau khi file đã lưu xong. Nếu báo lỗi, không dùng file dở dang để khôi phục.
+Giữ một bản ngoài điện thoại (máy tính, thiết bị lưu khác, hoặc Drive do anh chủ động chọn).
+LDB không lưu mật khẩu bản sao và không khôi phục được mật khẩu bị quên. Cần giữ cả file và mật khẩu.
+Không tự xóa ảnh hoặc công sau khi sao lưu.
+
+3. KHÔI PHỤC / CHUYỂN MÁY
+Trên điện thoại mới hoặc LDB chưa có nhân viên/công: chọn Khôi phục từ bản sao ở màn hình bắt đầu.
+Nếu đã thiết lập cửa hàng trống: đăng nhập quản trị → Cài đặt → Khôi phục từ bản sao.
+Chọn file .ldbbackup. Chạm tên file; biểu tượng xem trước trong trình chọn tệp không phải nút khôi phục.
+Nhập mật khẩu bản sao → Kiểm tra file.
+Ứng dụng kiểm tra file, ảnh, PIN dạng băm, tham chiếu dữ liệu và cho xem trước số nhân viên/lượt công/ảnh.
+Kiểm tra đúng cửa hàng rồi mới chọn Khôi phục vào máy trống.
+Sau khi hoàn tất, dùng mã/PIN và mật khẩu quản lý như trên máy cũ.
+Nếu bộ chọn tệp của máy khó thao tác, trên máy mới có thể mở ứng dụng Tệp → chọn bản sao → Chia sẻ → Khôi phục bản sao LDB. Vẫn cần mật khẩu, kiểm tra file và xác nhận xem trước; không tự nhập dữ liệu từ file chia sẻ.
+
+Khôi phục được file JSON xuất từ bản Android 0.1/0.2. Với JSON cũ, nhập mật khẩu quản lý của cửa hàng trong bản sao; đây là file cũ chưa mã hóa.
+Không nhập file SQLite hoặc bản sao của Windows vào Android.
+Máy đang có nhân viên, công hoặc lương sẽ chặn khôi phục đè. Bản này chưa ghép dữ liệu giữa hai máy.
+Không xóa dữ liệu đang dùng để “thử khôi phục”. Hãy thử trên thiết bị trống và kiểm tra xong mới chuyển máy chính.
+File sai mật khẩu, thiếu/hỏng hoặc không hợp lệ sẽ không được ghi vào dữ liệu đang dùng.
+Bản thử giới hạn dữ liệu khôi phục tối đa 512 MB sau giải nén; bản sao cũ dung lượng lớn có thể cần thiết bị có bộ nhớ lớn hơn.
+
+4. BỔ SUNG CÔNG BỊ QUÊN
+Quản trị → Bảng công → + Bổ sung công.
+Chọn nhân viên. Chọn cả giờ vào/tan để bổ sung một ca, hoặc chỉ một lượt còn thiếu.
+Ví dụ quên tan ca: bỏ chọn Bổ sung giờ vào, giữ Bổ sung giờ tan và chọn thời gian thực tế.
+Nhập lý do ít nhất 6 ký tự → Lưu công bổ sung.
+Công bổ sung có nhãn Quản lý bổ sung, không tạo ảnh giả và không sửa/xóa các lượt chấm gốc.
+Không cho nhập công tương lai hoặc tạo ca trùng/thiếu lượt mới. Chọn cả ngày và giờ khi ca qua đêm.
+
+5. ĐIỀU CHỈNH GIỜ TÍNH CÔNG
+Bảng công → chọn lượt → Xem / Điều chỉnh → Điều chỉnh giờ.
+Chọn giờ tính công mới, ghi lý do và lưu.
+Giờ chấm gốc và ảnh gốc giữ nguyên. Lương dùng giờ tính công sau điều chỉnh.
+Có thể Hủy điều chỉnh để trở lại giờ chấm gốc; cần lý do và nhập lại mật khẩu quản lý.
+Công bổ sung có thể Hủy công bổ sung. Nếu đã thêm cả cặp vào/tan trong một lần, hủy cả cặp đó.
+Muốn sửa một công bổ sung sai: hủy lần bổ sung sai có lý do rồi nhập lại đúng.
+Lịch sử thay đổi được giữ. Quản trị → Cài đặt → Nhật ký thao tác quản lý xem 200 dòng gần nhất; các dòng cũ vẫn được lưu và có trong bản sao.
+Thay đổi ảnh hưởng tháng đã chốt bị chặn. Mở lại tháng tương ứng có lý do trước khi sửa, rồi chốt lại khi kiểm tra xong.
+
+6. QUY TRÌNH CUỐI THÁNG
+Quản trị → Lương → chọn tháng.
+Làm lần lượt: Kiểm công → Thiết lập lương → Chốt tháng → Xuất Excel.
+Cần đối chiếu cho biết nhân viên thiếu lượt, thiếu lương, phút nghỉ vượt công hoặc có số tiền cần kiểm tra.
+Có thể mở bảng công từ màn hình đối chiếu để xử lý đúng tháng.
+Lấy thiết lập lương từ tháng trước chỉ áp dụng cho người chưa có lương tháng đang chọn. Không ghi đè thiết lập đã có.
+Chỉ lấy mức lương, đơn giá giờ và tỷ lệ hoa hồng; có lựa chọn lấy thêm phụ cấp. Không chuyển thưởng, điều chỉnh, tạm ứng, doanh số hoặc phút nghỉ không lương.
+Cách tính lương tháng/giờ của 0.2 giữ nguyên. Không tự trừ lương theo ô công trống hoặc thiếu ảnh.
+Excel có 6 trang, kẻ ô, lọc, cố định tiêu đề và bảng công ngày 1–31.
+Công bổ sung/điều chỉnh có nhãn riêng; Chi tiet cho xem giờ tính công, giờ ghi gốc, nguồn và lý do.
+Bảng ngày dùng màu xanh dương để nhận biết công bổ sung/điều chỉnh; đỏ cho thiếu lượt, vàng cho thiếu ảnh.
+Xuất dự kiến trước khi chốt được đánh dấu DU-KIEN. Báo cáo tháng đã chốt lấy số đã lưu cố định.
+Sửa Excel không cập nhật ngược vào ứng dụng.
+
+7. ĐIỆN THOẠI ĐẶT TẠI QUẦY
+Cài đặt hiển thị bộ nhớ còn trống, số ảnh/dung lượng ảnh, kích thước dữ liệu, pin và nhiệt độ máy báo.
+Máy gần đầy có cảnh báo. Nếu dung lượng còn quá thấp, ứng dụng dừng ghi công để tránh ghi thiếu ảnh/dữ liệu.
+Đặt thiết bị chắc chắn, đủ sáng, thoáng; giữ ngày giờ tự động.
+Nếu camera bận, đóng ứng dụng camera khác rồi chọn Mở lại camera.
+Có thể bật Nhắc mở LDB sau khi khởi động máy. Android 13 trở lên cần cho phép thông báo.
+Sau khởi động, chạm thông báo để mở quầy và kiểm tra camera. Đây không phải cơ chế âm thầm tự bật camera ở nền.
+Ghim màn hình quầy sử dụng chức năng ghim của Android. Đọc cách thoát trên điện thoại trước khi xác nhận; đây chưa phải chế độ khóa thiết bị doanh nghiệp.
+Cập nhật bằng APK cùng chữ ký. Không gỡ ứng dụng hoặc xóa bộ nhớ khi cần giữ công.
+
+GIỚI HẠN
+Android tiếp tục là bản thử độc lập, chưa đồng bộ Windows/admin web hoặc giữa các điện thoại, chưa tự gửi email và chưa có ứng dụng riêng cho từng nhân viên.
+Chưa tự tính phép, tăng ca theo hệ số, thuế/bảo hiểm. Chưa có điều khiển thiết bị doanh nghiệp từ xa.
+Sao lưu có mật khẩu hiện do quản lý chủ động thực hiện; chưa tự lưu định kỳ ra Drive.
+Nên thử trọn một kỳ công/lương bằng dữ liệu mẫu trước khi thay hệ thống chính.

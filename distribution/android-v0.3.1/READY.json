@@ -1,0 +1,14 @@
+{
+  "version": "0.3.1",
+  "platform": "Android",
+  "prerelease": true,
+  "makeLatest": false,
+  "publicAssets": {
+    "HUONG-DAN-ANDROID.txt": "c893830f3475c1e450ae1319993db6dcbfeba9fb3fdb4d1981a3cc4de7bc480d",
+    "LDB-Cham-Cong-Android-0.3.1.apk": "88b9adca152c4a6676066c0ab347638614bdf9f24b466407717ea8059750b17a",
+    "RELEASE-NOTES.md": "045e362aaf6ed3d3064b0dd25af86a3f916bbebdcddb7443b50de34a0acf3ce9",
+    "SHA256SUMS.txt": "98681c58a00e97d40e5f60bb4d1601fe3e2551906bf546fcb1b637f5ccf3b7ae"
+  },
+  "containsCustomerData": false,
+  "containsPrivateKeys": false
+}
