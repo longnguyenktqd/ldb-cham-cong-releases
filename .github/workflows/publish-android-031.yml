@@ -35,12 +35,16 @@ jobs:
           set -euo pipefail
           gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '.id' > windows-before.txt
           if gh release view android-v0.3.1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
-            echo 'Android release already exists; refusing to overwrite assets'
-            exit 1
-          fi
+            test "$(gh release view android-v0.3.1 --repo "$GITHUB_REPOSITORY" --json isDraft --jq .isDraft)" = true
+          else
           gh release create android-v0.3.1 release-files/LDB-Cham-Cong-Android-0.3.1.apk release-files/HUONG-DAN-ANDROID.txt release-files/SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'LDB Android 0.3.1 — Bản thử đặt tại quầy' --notes-file release-files/RELEASE-NOTES.md --draft --prerelease --latest=false
+          fi
           mkdir verified
-          gh release download android-v0.3.1 --repo "$GITHUB_REPOSITORY" --dir verified --pattern '*.apk' --pattern 'HUONG-DAN-ANDROID.txt' --pattern 'SHA256SUMS.txt'
+          for attempt in 1 2 3; do
+            if gh release download android-v0.3.1 --repo "$GITHUB_REPOSITORY" --dir verified --clobber --pattern '*.apk' --pattern 'HUONG-DAN-ANDROID.txt' --pattern 'SHA256SUMS.txt'; then break; fi
+            if [ "$attempt" = 3 ]; then exit 1; fi
+            sleep 5
+          done
           cmp release-files/LDB-Cham-Cong-Android-0.3.1.apk verified/LDB-Cham-Cong-Android-0.3.1.apk
           cmp release-files/HUONG-DAN-ANDROID.txt verified/HUONG-DAN-ANDROID.txt
           cmp release-files/SHA256SUMS.txt verified/SHA256SUMS.txt

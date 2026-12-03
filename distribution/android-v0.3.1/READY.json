@@ -10,5 +10,6 @@
     "SHA256SUMS.txt": "98681c58a00e97d40e5f60bb4d1601fe3e2551906bf546fcb1b637f5ccf3b7ae"
   },
   "containsCustomerData": false,
-  "containsPrivateKeys": false
+  "containsPrivateKeys": false,
+  "publicationAttempt": 2
 }
