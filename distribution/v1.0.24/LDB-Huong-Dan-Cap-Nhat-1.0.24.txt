@@ -1,0 +1,16 @@
+﻿LDB 1.0.24 — Nâng cấp trải nghiệm và tương thích Gmail
+
+• Nhắc cuối tháng và mở nhanh công/lương cần kiểm tra.
+• Dán nhân viên từ Excel hoặc CSV UTF-8, xem trước và chống trùng; không ghi đè.
+• Nhân viên gửi yêu cầu nghỉ/đổi giờ ca; quản lý duyệt có lý do, giữ lịch sử.
+• Danh sách kiểm tra bàn giao, sao lưu, phục hồi và mẫu Excel.
+• Admin riêng có thống kê hạn mức Gmail và trạng thái tổng hợp mỗi phiên đồng bộ.
+
+EMAIL: Khách cũ giữ nguyên quyền đã cấp. Mã năm/gói riêng mua mới gửi thủ công; mã trọn đời mới được tự gửi ngày 1. Mã mới tối đa 2 email nhận; mã cũ giữ tối đa 10. Máy tắt hoặc mất mạng sẽ gửi bù khi chạy và kết nối lại. Giới hạn Google tính theo người nhận, không phải số cửa hàng.
+
+Dịch vụ Google đã cập nhật tại địa chỉ cũ, nhận mẫu LDB-KE-TOAN-… cùng mẫu cũ. Đã kiểm tra trên dịch vụ đang triển khai bằng Excel giả và chế độ không gửi thư.
+
+CẬP NHẬT: Sao lưu trước, chạy LDB-Cai-Dat-Cham-Cong-1.0.24.exe trên đúng máy/Windows, cho phép quyền quản trị và chờ hoàn tất. Không tự gỡ hoặc xóa dữ liệu cũ. Sau cài kiểm tra nhân viên, công, ảnh, lương và mã kích hoạt. Không cần cấp lại mã chỉ vì cập nhật.
+Giữ nguyên khóa cấp mã và lịch sử trong công cụ chủ phần mềm, không giao cho khách.
+
+Hỗ trợ: 0355636456 · https://pmchamcong.pages.dev/

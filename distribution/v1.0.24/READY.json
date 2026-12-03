@@ -1,0 +1,13 @@
+{
+  "version": "1.0.24",
+  "reviewedPublicFiles": {
+    "LDB-Cai-Dat-Cham-Cong-1.0.24.exe": "09b98b8ade30cab4562ff588e53de3975816347e8e60b4067d87b6dd8b53a3e8",
+    "LDB-Huong-Dan-Cap-Nhat-1.0.24.txt": "a7ea89f6a611258c57a265bc6fec5a245a9f482acd7db834dda793ca857a045d",
+    "LDB-Huong-Dan-Su-Dung.pdf": "4c91dbdfad809d84575d56c674bab48a1270831f088b6d0241e0b76f96260111",
+    "ldb-update.json": "735eb1d762a7baf54fe9b65f03e1063157e524d4ab96d7cd7a7cfff54a81a3d5"
+  },
+  "containsPrivateSource": false,
+  "containsPrivateKeys": false,
+  "customerDataIncluded": false,
+  "documentationFinalized": true
+}
