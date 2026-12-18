@@ -1,0 +1,19 @@
+LDB WINDOWS 1.0.25 — SỬA KHÓA NHẦM GÓI TRỌN ĐỜI DO MỐC GIỜ
+
+Bản sửa dành cho máy đã có mã trọn đời hợp lệ nhưng hiện “Mốc giờ bảo vệ bị lỗi”, kể cả sau khi khởi động lại Windows.
+Sau cập nhật, mã trọn đời đã ký đúng sản phẩm, đúng máy và đúng phiên bản lớn không còn phụ thuộc file mốc giờ chống kéo dài gói có hạn.
+Giữ nguyên mã kích hoạt đã cấp, quyền email cũ, dữ liệu công, ảnh, mã/PIN, lương và nơi lưu dữ liệu.
+Không cần cấp lại mã hoặc mua lại gói. Không đổi khóa cấp mã. Gói năm/tùy chỉnh/dùng thử vẫn kiểm tra mốc giờ và thời hạn như cũ.
+
+CẬP NHẬT CHO KHÁCH ĐANG LỖI
+1. Nếu đang vào được quản lý, tải thêm bản sao lưu. Nếu đang bị chặn, giữ nguyên toàn bộ thư mục dữ liệu và mã cũ.
+2. Dùng đúng máy và tài khoản Windows đang chấm công. Tạm dừng chấm công trong lúc cập nhật.
+3. Chạy LDB-Cai-Dat-Cham-Cong-1.0.25.exe, chấp nhận quyền quản trị và chờ hoàn tất. Không gỡ bản cũ, xóa dữ liệu hay xóa file bản quyền/mốc giờ thủ công.
+4. Mở biểu tượng LDB. Mã trọn đời đang lưu được nhận lại. Kiểm tra nhân viên, công, ảnh và trạng thái bản quyền.
+5. Khởi động lại Windows và kiểm tra mở LDB. Nếu máy chưa lưu mã cũ, có thể nhập lại đúng mã trọn đời đã cấp cho chính máy đó.
+
+LƯU Ý NGÀY GIỜ
+Vẫn cần đặt đúng ngày giờ Windows để ghi công chính xác. Bản sửa không tự chỉnh đồng hồ Windows. Mã sai chữ ký/sai máy, chưa tới ngày bắt đầu hoặc Windows lùi trước ngày cấp mã vẫn phải xử lý đúng nguyên nhân.
+Chưa kiểm tra trực tiếp lần khởi động lại trên máy cửa hàng; đã kiểm tra trong vùng dữ liệu riêng, mở tiến trình Windows mới, mốc giờ hỏng và chính hai mã trọn đời cũ của khách.
+
+Hỗ trợ/Zalo: 0355636456
