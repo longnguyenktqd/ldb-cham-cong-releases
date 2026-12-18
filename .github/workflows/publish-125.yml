@@ -24,7 +24,7 @@ jobs:
           repo = os.environ['GITHUB_REPOSITORY']
           assert repo == 'longnguyenktqd/ldb-cham-cong-releases'
           base = 'https://raw.githubusercontent.com/' + repo + '/' + os.environ['GITHUB_SHA'] + '/distribution/v1.0.25/'
-          staging = 'https://8c34e553.pmchamcong.pages.dev/release125/'
+          staging = 'https://pmchamcong.pages.dev/release125/'
           folder = pathlib.Path('release-files')
           folder.mkdir()
           expected = {"LDB-Cai-Dat-Cham-Cong-1.0.25.exe": "77fcf233e183472d05f84c2a7af8a8ae678581eefbe358334995699da7d9d8d2", "LDB-Huong-Dan-Cap-Nhat-1.0.25.txt": "35e0b61a6e193429b73b107842844c3cd9198b01b978538f34c1166997a597a1", "LDB-Huong-Dan-Su-Dung.pdf": "4c91dbdfad809d84575d56c674bab48a1270831f088b6d0241e0b76f96260111", "ldb-update.json": "bf4b8436a4258900d9fdb91647a5102a69bdd7b5b9ff8e828a228c819b54f1df"}
@@ -35,7 +35,7 @@ jobs:
                       with target.open('wb') as output:
                           sources = ['part0.bin', 'part1.bin'] if name.endswith('.exe') else [name]
                           for source in sources:
-                              with urllib.request.urlopen(staging + source, timeout=90) as response:
+                              with urllib.request.urlopen(urllib.request.Request(staging + source, headers={'User-Agent':'Mozilla/5.0 LDB-Release-Publisher/1.0','Accept':'*/*'}), timeout=90) as response:
                                   while True:
                                       chunk = response.read(1024 * 1024)
                                       if not chunk: break

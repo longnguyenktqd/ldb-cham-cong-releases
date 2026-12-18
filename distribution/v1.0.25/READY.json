@@ -11,5 +11,6 @@
   "customerDataIncluded": false,
   "preservesActivation": true,
   "preservesAndroidRelease": true,
-  "staging": "https://8c34e553.pmchamcong.pages.dev/release125/"
+  "staging": "https://pmchamcong.pages.dev/release125/",
+  "publicationAttempt": 2
 }
