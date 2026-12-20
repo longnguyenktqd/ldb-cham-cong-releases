@@ -1,6 +1,13 @@
 # Chấm công cửa hàng LDB
 
-## Mới trong Windows 1.0.26
+## Mới trong Windows 1.0.27
+
+- Thêm nút **Chọn file để khôi phục** trong Cài đặt và màn hình kích hoạt, dùng được khi máy mới chưa kích hoạt.
+- Chọn Mở LDB, xác nhận quyền quản trị Windows rồi chọn file .sqlite tải từ admin. Không cần nhập lệnh Windows + R.
+- Kiểm tra file, sao lưu dữ liệu hiện tại trước khi thay; giữ PIN theo bản sao và giữ mã kích hoạt/quyền email đang có trên máy. Đổi máy vẫn dùng chức năng chuyển mã từ lịch sử cũ.
+- PDF cập nhật hai trang đầu về nút khôi phục, Drive và chuyển máy. Link Android giữ nguyên.
+
+## Sao lưu Drive từ Windows 1.0.26
 
 - Sao lưu dữ liệu lên Drive khi chủ cửa hàng đồng ý; mặc định tắt, mã hóa trước khi gửi và không kèm ảnh.
 - Mất mạng giữ bản chờ, tự gửi bù khi phần mềm chạy lại và có mạng. Hiển thị thời điểm dữ liệu trong bản sao và lần máy chủ xác nhận.
