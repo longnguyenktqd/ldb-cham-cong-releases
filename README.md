@@ -1,21 +1,23 @@
 # Chấm công cửa hàng LDB
 
-## Mới trong LDB 1.0.24
+## Mới trong Windows 1.0.26
 
-- Nhắc đối soát cuối tháng, mở nhanh công/lương và báo cáo kế toán.
-- Nhập nhiều nhân viên bằng cách dán từ Excel hoặc CSV UTF-8, có xem trước, che PIN và chống trùng; không ghi đè nhân viên cũ.
-- Nhân viên xin nghỉ hoặc đổi giờ ca của mình; quản lý duyệt có lý do. Giữ lịch sử, không tự sửa giờ chấm hoặc trừ lương.
-- Danh sách kiểm tra bàn giao: nhân viên, ca hoàn chỉnh, Excel, sao lưu, thử phục hồi và email.
-- Dịch vụ Gmail đã sửa tương thích tên mẫu LDB-KE-TOAN-… và giữ mẫu cũ. Admin riêng có thống kê hạn mức và trạng thái tổng hợp.
+- Sao lưu dữ liệu lên Drive khi chủ cửa hàng đồng ý; mặc định tắt, mã hóa trước khi gửi và không kèm ảnh.
+- Mất mạng giữ bản chờ, tự gửi bù khi phần mềm chạy lại và có mạng. Hiển thị thời điểm dữ liệu trong bản sao và lần máy chủ xác nhận.
+- Hỗ trợ phục hồi công/PIN và chuyển gói trọn đời khi đổi máy qua chủ LDB sau xác minh. Giữ nguyên dữ liệu, mã kích hoạt, cách tính lương và quyền email cũ.
 
-### Quyền email
-Mã khách cũ giữ nguyên quyền tự gửi và danh sách nhận hiện có (tối đa 10). Mã năm/gói riêng cấp mới vẫn tải Excel và gửi ngay; lịch tự gửi ngày 1 dành cho mã trọn đời cấp mới. Mã mới tối đa 2 địa chỉ nhận. Máy cần chạy và có mạng; máy tắt hoặc mất mạng sẽ gửi bù khi mở lại. Hạn mức Gmail tính theo người nhận, không phải số cửa hàng.
+### Bật sao lưu Drive
+Cài đặt → Sao lưu khi máy hỏng → đọc thông báo, đồng ý và bật → Lưu thiết lập → Sao lưu ngay. Kiểm tra trạng thái thành công. Phần mềm kiểm tra khoảng 30 phút khi đang chạy; máy tắt không thể sao lưu. Đây không phải đồng bộ tức thời. Bản Drive không kèm ảnh; hãy giữ thêm bản sao lưu riêng nếu cần ảnh. PDF có hướng dẫn bật và khôi phục ở hai trang đầu.
 
 ### Cập nhật giữ dữ liệu
-Sao lưu trước. Chạy LDB-Cai-Dat-Cham-Cong-1.0.24.exe trên đúng máy và Windows đang dùng. Không tự gỡ hoặc xóa dữ liệu cũ. Giữ dữ liệu, ảnh, mã kích hoạt và cách tính lương; không cần cấp lại mã chỉ vì cập nhật. Kiểm tra lại dữ liệu và bản quyền sau cài.
+Sao lưu trước, thoát LDB rồi chạy bộ cài trên đúng máy và tài khoản Windows đang dùng. Không gỡ phần mềm hoặc xóa dữ liệu cũ. Cập nhật cùng máy không cần cấp lại mã. Kiểm tra công, ảnh, PIN, bản quyền và email sau cài.
 
-Đã kiểm tra hồi quy, nâng cấp trong vùng riêng và kiểm tra mẫu Excel trên dịch vụ Google thật bằng dữ liệu giả, không gửi thư. Bộ cài chưa có chứng thư nhà phát hành Windows nên có thể vẫn có cảnh báo danh tiếng tải xuống.
+### Quyền email
+Khách cũ giữ nguyên quyền đã cấp. Mã năm/gói riêng mới vẫn tải Excel và gửi ngay; lịch tự gửi ngày 1 dành cho mã trọn đời mới. Mã mới tối đa 2 email, mã cũ giữ tối đa 10 theo chính sách đã cấp. Máy cần chạy và có mạng; hạn mức Google tính theo người nhận.
 
-Website: https://pmchamcong.pages.dev/ · Hỗ trợ/Zalo: 0355636456.
+[Tải Windows và PDF mới nhất](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest) · [Website](https://pmchamcong.pages.dev/)
 
-Tải bộ cài và PDF tại [bản phát hành mới nhất](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/latest).
+### Android 0.3.1
+[Tải APK Android](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/download/android-v0.3.1/LDB-Cham-Cong-Android-0.3.1.apk) · [Hướng dẫn Android](https://github.com/longnguyenktqd/ldb-cham-cong-releases/releases/download/android-v0.3.1/HUONG-DAN-ANDROID.txt)
+
+Bản Android và link tải giữ nguyên; hướng dẫn sao lưu Drive trên áp dụng cho Windows 1.0.26. Hỗ trợ/Zalo: 0355636456.
