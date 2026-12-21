@@ -1,0 +1,55 @@
+name: Attach one-page guide to LDB 1.0.27
+on:
+  push:
+    branches: [main]
+    paths: ['distribution/v1.0.27/quick-guide-ready.json']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: ldb-quick-guide-v1.0.27
+  cancel-in-progress: false
+jobs:
+  attach-guide:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Add reviewed PDF and preserve all published release assets
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, json, pathlib, hashlib, urllib.request, subprocess
+          repo=os.environ['GITHUB_REPOSITORY']
+          assert repo=='longnguyenktqd/ldb-cham-cong-releases'
+          name='LDB-1.0.27-Huong-Dan-Nhanh-1-Trang.pdf'
+          expected='1af068629bf9028045202cec8a9fbbad6a772a51b876776549713ec83d4ca2f6'
+          api=lambda suffix: json.loads(subprocess.check_output(['gh','api','repos/'+repo+'/'+suffix]))
+          describe=lambda r: [(a['id'],a['name'],a['size'],a.get('digest'),a['browser_download_url']) for a in r['assets']]
+          before=api('releases/tags/v1.0.27')
+          assert before['id']==490224507 and not before['draft'] and not before['prerelease']
+          assert any(a['name']=='LDB-Cai-Dat-Cham-Cong-1.0.27.exe' and a.get('digest')=='sha256:c1359d3add5c9a1682baf51dfedef936faf44a653993415cc42b8206ab9f359e' for a in before['assets'])
+          latest=api('releases/latest')['id']
+          android=describe(api('releases/tags/android-v0.3.1'))
+          raw='https://raw.githubusercontent.com/'+repo+'/'+os.environ['GITHUB_SHA']+'/docs/'+name
+          with urllib.request.urlopen(raw,timeout=60) as response: data=response.read()
+          assert data.startswith(b'%PDF-') and len(data)==91100 and hashlib.sha256(data).hexdigest()==expected
+          pathlib.Path(name).write_bytes(data)
+          existing=[a for a in before['assets'] if a['name']==name]
+          if existing:
+              assert len(existing)==1 and existing[0].get('digest')=='sha256:'+expected
+          else:
+              subprocess.run(['gh','release','upload','v1.0.27',name,'--repo',repo],check=True)
+          after=api('releases/tags/v1.0.27')
+          assert after['id']==before['id'] and after['tag_name']==before['tag_name']
+          assert all(x in describe(after) for x in describe(before)), 'Existing release asset changed'
+          asset=[a for a in after['assets'] if a['name']==name]
+          assert len(asset)==1 and asset[0].get('digest')=='sha256:'+expected
+          assert api('releases/latest')['id']==latest, 'Latest release changed'
+          assert describe(api('releases/tags/android-v0.3.1'))==android, 'Android assets changed'
+          pathlib.Path('verify').mkdir()
+          subprocess.run(['gh','release','download','v1.0.27','--repo',repo,'--pattern',name,'--dir','verify'],check=True)
+          assert hashlib.sha256((pathlib.Path('verify')/name).read_bytes()).hexdigest()==expected
+          print('ONE_PAGE_GUIDE_PUBLISHED; downloaded hash verified; installer, full guide, signed update feed, Android assets and latest release unchanged')
+          PY
